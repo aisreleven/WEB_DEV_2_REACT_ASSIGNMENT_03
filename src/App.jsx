@@ -3,9 +3,10 @@ import "./App.css";
 
 export default function App() {
   const [students, setStudents] = useState([
-    { name: "Ankit", score: 78 },
-    { name: "Raman", score: 45 },
-    { name: "Doremon", score: 90 },
+    { name: "Ankit", score: 100 },
+    { name: "Doremon", score: 100 },
+    { name: "Vibhash", score: 95 },
+    { name: "Priyanshu", score: 94 },
     { name: "Hitesh", score: 68 }
   ]);
 
